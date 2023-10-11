@@ -1,5 +1,7 @@
+## O que são
 Comandos inline são comandos que contém uma fórmula de rolagem e são formatados como `[[/roll 1d6]]`.
 
+### Argumentos
 Nesse sistema, é possível criar um comando de rolagem para usar um atributo com o comando `[[/roll 1d6 + @atr]]`, onde `atr` pode ser `poder`, `habilidade` ou `resistência`.
 
 ## Abrir a Janela de Atributo
